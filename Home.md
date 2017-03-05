@@ -14,5 +14,6 @@ I think that in many cases a rules based mapping is more applicable, i.e.
 2. Remove underscores and try to match
 3. Remove repeating words and try to match, e.g. when mapping from ORDER_ID database column to an Order class then try mapping to ID. 
 
+What about all the edge cases, I believe the above rules will get all mappings 95% correct, so what about the other 5%?  Rather than trying to define all possible rules I prefer to allow custom mapping code to be injected to handle the edge cases.
 
  
